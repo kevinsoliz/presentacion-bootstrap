@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="bootstrap.min.css" />
+    <script defer src="bootstrap.min.js"></script>
+  </head>
+  <body>
+    <div class="container-sm">
+      <h1 class="mb-5 text-center">Sistema de Grid</h1>
+
+      <h2 class="text-center">Básico</h2>
+      <div class="row">
+        <div class="col bg-light border">1</div>
+        <div class="col bg-light border">2</div>
+        <div class="col bg-light border">3</div>
+        <div class="col bg-light border">4</div>
+        <div class="col bg-light border">5</div>
+        <div class="col bg-light border">6</div>
+        <div class="col bg-light border">7</div>
+        <div class="col bg-light border">8</div>
+        <div class="col bg-light border">9</div>
+        <div class="col bg-light border">10</div>
+        <div class="col bg-light border">11</div>
+        <div class="col bg-light border">12</div>
+      </div>
+      <br />
+      <div class="row">
+        <div class="col bg-light border">3</div>
+        <div class="col bg-light border">3</div>
+        <div class="col bg-light border">3</div>
+      </div>
+
+      <br /><br />
+
+      <h2 class="text-center">Tamaño personalizado</h2>
+      <div class="row">
+        <div class="col-6 bg-light border">6</div>
+        <div class="col-6 bg-light border">6</div>
+      </div>
+      <br />
+      <div class="row">
+        <div class="col-4 bg-light border">4</div>
+        <div class="col-8 bg-light border">8</div>
+      </div>
+
+      <br /><br />
+
+      <h2 class="text-center">Responsive</h2>
+      <p>Tendremos dos columnas a partir de los 768px (breakpoint md).</p>
+      <div class="row">
+        <div class="col-md-6 bg-light border">6</div>
+        <div class="col-md-6 bg-light border">6</div>
+      </div>
+      <br />
+      <p>
+        A partir del breakpoint sm cada celda ocupa 6 trozos, cuando llega al
+        breakpoint lg cada celda ocupa 3 trozos.
+      </p>
+      <div class="row">
+        <div class="col-sm-6 col-lg-3 bg-light border">celda</div>
+        <div class="col-sm-6 col-lg-3 bg-light border">celda</div>
+        <div class="col-sm-6 col-lg-3 bg-light border">celda</div>
+        <div class="col-sm-6 col-lg-3 bg-light border">celda</div>
+      </div>
+
+      <br /><br />
+
+      <h1 class="text-center">row-cols</h1>
+      <p>
+        Especificamos directamente el número de columnas que queremos. En extra
+        small queremos una sola columana, en md queremos 2 y en lg 3:
+      </p>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3">
+        <div class="col bg-light border">Column</div>
+        <div class="col bg-light border">Column</div>
+        <div class="col bg-light border">Column</div>
+        <div class="col bg-light border">Column</div>
+        <div class="col bg-light border">Column</div>
+        <div class="col bg-light border">Column</div>
+        <div class="col bg-light border">Column</div>
+        <div class="col bg-light border">Column</div>
+        <div class="col bg-light border">Column</div>
+        <div class="col bg-light border">Column</div>
+        <div class="col bg-light border">Column</div>
+      </div>
+
+      <br /><br />
+
+      <h2 class="text-center">Anidación</h2>
+      <div class="row">
+        <div class="col bg-light border">Columna</div>
+        <div class="col bg-light border">Columna</div>
+        <div class="col bg-light border">
+          Columna
+          <div class="row p-3">
+            <div class="col border">columna</div>
+            <div class="col border">columna</div>
+          </div>
+        </div>
+      </div>
+
+      <br /><br />
+
+      <h2 class="text-center">Gutters</h2>
+      <div class="row g-3">
+       <div class="col-md-4"><div class="text-bg-primary">Columna 1</div></div>
+       <div class="col-md-4"><div class="text-bg-primary">Columna 1</div></div>
+       <div class="col-md-4"><div class="text-bg-primary">Columna 1</div></div>
+      </div>
+      <br /><br />
+
+      <h1 class="text-center">Orden</h1>
+      <div class="row">
+        <div class="col bg-light border order-2">Columna 1</div>
+        <div class="col bg-light border order-4">Columna 2</div>
+        <div class="col bg-light border order-1">Columna 3</div>
+        <div class="col bg-light border order-3">Columna 4</div>
+      </div>
+    </div>
+
+    <div style="height: 400px"></div>
+  </body>
+</html>
